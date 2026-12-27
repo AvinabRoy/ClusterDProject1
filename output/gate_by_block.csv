@@ -1,0 +1,11 @@
+area_id,block,district,area_sq_km,sand_pct,silt_pct,clay_pct,bulk_density_g_cm3,ph,texture_name,texture_score,bulk_density_score,ph_score,gate_score,unfit_pct
+WB-3057,Para,Purulia,309.01,29.595,35.955,34.45,1.426,6.618,clay loam,0.8,0.895,1.0,0.789,0
+WB-3062,Raghunathpur-Ii,Purulia,199.1,30.017,36.345,33.638,1.44,6.612,clay loam,0.8,0.829,1.0,0.773,0
+WB-3056,Neturia,Purulia,199.08,36.321,32.609,31.071,1.446,6.502,clay loam,0.802,0.777,1.0,0.729,0
+WB-3061,Raghunath Pur-I,Purulia,193.08,32.768,34.602,32.631,1.456,6.529,clay loam,0.8,0.771,1.0,0.729,0
+WB-3053,Kashipur,Purulia,452.81,34.607,34.613,30.779,1.48,6.437,clay loam,0.8,0.676,1.0,0.674,0
+WB-3049,Hura,Purulia,391.96,35.142,32.783,32.075,1.462,6.344,clay loam,0.8,0.749,1.0,0.745,0
+WB-3054,Manbazar-I,Purulia,382.64,37.674,30.0,32.325,1.455,6.176,clay loam,0.8,0.776,1.0,0.756,0
+WB-3058,Puncha,Purulia,328.69,37.105,30.657,32.238,1.458,6.251,clay loam,0.8,0.768,1.0,0.758,0
+WB-3047,Barabazar,Purulia,428.62,33.537,32.393,34.07,1.456,6.263,clay loam,0.8,0.774,1.0,0.757,0
+WB-3059,Purulia-I,Purulia,284.1,30.682,35.099,34.218,1.451,6.466,clay loam,0.8,0.796,1.0,0.755,0
