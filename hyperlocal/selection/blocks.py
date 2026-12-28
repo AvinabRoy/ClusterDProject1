@@ -7,7 +7,7 @@ from hyperlocal.selection.areas import Area, RURAL_BLOCK
 # ---------------- Settings ----------------
 
 BLOCKS_FILE = "data/west_bengal_blocks.geojson"
-AREA_CRS = "EPSG:6933"  # equal-area projection, used only to measure area
+AREA_CRS = "EPSG:6933"  
 
 
 # ---------------- Clean ----------------

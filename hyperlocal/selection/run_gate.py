@@ -7,7 +7,7 @@ ee.Initialize(project="clusterdproject1-vuln")
 
 # ---------------- Settings ----------------
 
-LIMIT = 10  # number of blocks to run; set to None to run all of them
+LIMIT = None
 
 # ---------------- Run ----------------
 
